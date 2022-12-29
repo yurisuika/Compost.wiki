@@ -9,26 +9,28 @@ The bulk of the config is under the **items** option. This is where all of the i
 
 Compost will automatically correct discrepancies in regards to the chance and count range. Be sure to break out your quotation marks (see the pumpkin pie entry below)! Here is an example of a customized config.
 
-`{`
-  `"shuffle": true,`
-  `"items": [`
-    `{`
-      `"item": "minecraft:apple",`
-      `"chance": 1.0,`
-      `"min": 1,`
-      `"max": 1`
-    `},`
-    `{`
-      `"item": "minecraft:cookie",`
-      `"chance": 1.0,`
-      `"min": 2,`
-      `"max": 4`
-    `},`
-    `{`
-      `"item": "minecraft:pumpkin_pie{Enchantments:[{id:\"knockback\",lvl:2}]}",`
-      `"chance": 0.25,`
-      `"min": 1,`
-      `"max": 1`
-    `}`
-  `]`
-`}`
+```java
+{
+  "shuffle": true,
+  "items": [
+    {
+      "item": "minecraft:apple",
+      "chance": 1.0,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:cookie",
+      "chance": 1.0,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:pumpkin_pie{Enchantments:[{id:\"knockback\",lvl:2}]}",
+      "chance": 0.25,
+      "min": 1,
+      "max": 1
+    }
+  ]
+}
+```
