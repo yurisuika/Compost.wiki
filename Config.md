@@ -9,7 +9,7 @@ The bulk of the config is under the **items** option. This is where all of the i
 
 Compost will automatically correct discrepancies in regards to the chance and count range. Be sure to break out your quotation marks (see the pumpkin pie entry below)! Here is an example of a customized config.
 
-```java
+```json
 {
   "shuffle": true,
   "items": [
