@@ -44,11 +44,7 @@ In all instances below, the following rules apply:
 
 * `/compost groups query`
 
-  * Queries the number of entries in the config.
-
-* `/compost groups get`
-
-  * Gets a list of the entries in an sequential format.
+  * Queries a list of the entries in an sequential format.
 
 * `/compost groups reverse`
 
@@ -62,9 +58,9 @@ In all instances below, the following rules apply:
 
 **Group**
 
-* `/compost group get <group>`
+* `/compost group query <group>`
 
-  * Gets the selected entry.
+  * Queries the selected entry.
 
 * `/compost group remove <group>`
 
