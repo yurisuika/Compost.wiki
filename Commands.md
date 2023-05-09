@@ -28,9 +28,9 @@ Compost's commands are centered around its config. If you wish to purely edit th
 
     * **chance** : A double value of the chance to generate the item.
 
-    * **min** : An integer value of the minimum count of the item.
+    * **min** : An integer value of the minimum count of the itemstack.
 
-    * **max** : An integer value of the maximum count of the item.
+    * **max** : An integer value of the maximum count of the itemstack.
 
 * `/compost groups remove <group>`
 
