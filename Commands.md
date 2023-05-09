@@ -1,19 +1,5 @@
 Compost's commands are centered around its config. If you wish to purely edit the config via JSON, then only the first command will be useful to you. Otherwise, the rest allow for in-game configuration!
 
-In all instances below, the following rules apply:
-
-**value** : A boolean value (true/false).
-
-**group** : An integer value of the group's position in the config. This starts from 1.
-
-**item** : A string value of the item and optional NBT data.
-
-**chance** : A double value of the chance to generate the item.
-
-**min** : An integer value of the minimum count of the item.
-
-**max** : An integer value of the maximum count of the item.
-
 ***
 
 **Config**
@@ -38,6 +24,16 @@ In all instances below, the following rules apply:
 
   * Adds an entry to the end of the config.
 
+    * **item** : A string value of the item and optional NBT data.
+
+    * **chance** : A double value of the chance to generate the item.
+
+    * **min** : An integer value of the minimum count of the item.
+
+    * **max** : An integer value of the maximum count of the item.
+
 * `/compost groups remove <group>`
 
   * Removes the selected entry from the config.
+
+    * **group** : An integer value of the group's position in the config. This starts from 1.
