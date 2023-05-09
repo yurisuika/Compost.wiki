@@ -28,52 +28,16 @@ In all instances below, the following rules apply:
 
 ***
 
-**Shuffle**
-
-* `/compost shuffle query`
-
-  * Queries whether automatic extraction shuffling is enabled or disabled.
-
-* `/config shuffle set <value>`
-
-  * Sets the automatic extraction shuffling to _true_ or _false_.
-
-***
-
 **Groups**
 
 * `/compost groups query`
 
   * Queries a list of the entries in an sequential format.
 
-* `/compost groups reverse`
-
-  * Reverses the order of all entries in the config.
-
-* `/compost groups shuffle`
-
-  * Shuffles around all entries in the config.
-
-***
-
-**Group**
-
-* `/compost group query <group>`
-
-  * Queries the selected entry.
-
-* `/compost group remove <group>`
-
-  * Removes the selected entry from the config.
-
-* `/compost group add <item> <chance> <min> <max>`
+* `/compost groups add <item> <chance> <min> <max>`
 
   * Adds an entry to the end of the config.
 
-* `/compost group insert <group> <item> <chance> <min> <max>`
+* `/compost groups remove <group>`
 
-  * Inserts an entry at the selected position of the config.
-
-* `/compost group set <group> <item> <chance> <min> <max>`
-
-  * Sets an entry at the selected position of the config.
+  * Removes the selected entry from the config.
