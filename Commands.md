@@ -1,4 +1,8 @@
-**Config**
+### Commands
+
+These are Compost's commands and what they control.
+
+#### Config
 
 * `/compost config reload`
 
@@ -8,9 +12,7 @@
 
   * Resets the config to its default values. Use with caution!
 
-***
-
-**Groups**
+#### Groups
 
 * `/compost groups query`
 
