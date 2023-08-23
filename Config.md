@@ -1,4 +1,8 @@
-**Items**
+### Config Options
+
+These are Compost's config options and what they control.
+
+#### Items
 
 The bulk of the config is under the _items_ option. This is where all of the item entries are contained; each group contains 4 values that you must enter. You may have as many entries as you like, but be aware of the hopper extraction bottleneck.
 
@@ -9,7 +13,36 @@ The bulk of the config is under the _items_ option. This is where all of the ite
 
 ***
 
-Compost will automatically correct discrepancies in regards to the chance and count range. Be sure to break out your quotation marks (see the pumpkin pie entry below)! Here is an example of a customized config.
+### Default Config
+
+Here is an example of the default config.
+
+```json
+{
+  "items": [
+    {
+      "item": "minecraft:bonemeal",
+      "chance": 1.0,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:dirt",
+      "chance": 1.0,
+      "min": 1,
+      "max": 1
+    }
+  ]
+}
+```
+
+***
+
+### Customized Config
+
+Compost will automatically correct discrepancies in regards to the chance and count range. Be sure to break out your quotation marks (see the pumpkin pie entry below)!
+
+Here is an example of a customized config.
 
 ```json
 {
