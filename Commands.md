@@ -14,13 +14,13 @@ These are Compost's commands and what they control.
 
 #### Groups
 
-* `/compost groups query`
+* `/compost produce query`
 
-  * Queries a list of the entries in an sequential format.
+  * Queries a list of the produce entries for the currently loaded world in an sequential format.
 
-* `/compost groups add <item> <chance> <min> <max>`
+* `/compost produce add <item> <chance> <min> <max>`
 
-  * Adds an entry to the end of the config.
+  * Adds a produce entry to the end of the config for the currently loaded world.
 
     * **item** : A string value of the item and optional NBT data.
 
@@ -30,8 +30,8 @@ These are Compost's commands and what they control.
 
     * **max** : An integer value of the maximum count of the itemstack.
 
-* `/compost groups remove <group>`
+* `/compost produce remove <item>`
 
-  * Removes the selected entry from the config.
+  * Removes the selected produce entry for the currently loaded world from the config.
 
-    * **group** : An integer value of the group's position in the config. This starts from 1.
+    * **item** : A string value of the item and optional NBT data.
