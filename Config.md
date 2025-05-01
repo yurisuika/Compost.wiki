@@ -100,7 +100,7 @@ Here is an example of a customized config.
     },
     "compost": {
       "compost": {
-        "item": "farmersdelight:compost",
+        "item": "farmersdelight:organic_compost",
         "chance": 1.0,
         "count": {
           "min": 1,
