@@ -30,7 +30,7 @@ In the loot table, the `compost:match_compostable` condition runs a check to see
 
 ### Example Custom Data
 
-Here is an example of some simple data that shows a progressive increase in the strictness of `compost:match_compostable`'s `mode` paramter as working in 26.4. Please note that this varies based on version.
+Here is an example of some simple data that shows a progressive increase in the strictness of `compost:match_compostable`'s `mode` parameter as working in 26.4. Please note that this varies based on version.
 
 ```json
 {
